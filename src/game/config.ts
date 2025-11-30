@@ -1,0 +1,12 @@
+export const GAME_BOARD_ROW = 25;
+export const GAME_BOARD_COL = 10;
+export const GAME_BOARD_CELL_SIZE = 30;
+export const STAND_BY_COUNT = 2;
+export const MAX_SHAPE_SIZE = [4, 4];
+export const FRAGMENT_SIZE = 5;
+export const SPREAD_LIGHT_STEP = 8;
+export const ACTIVE_BOARD_ROWS = 4;
+export const GAME_INTERVAL_TIME = 1000;
+export const GAME_MOVE_BOARD_MULTIPLIER = 8;
+export const BOARD_LIGHT_COLOR = "#465468";
+export const BOARD_DARK_COLOR = "#334054";
